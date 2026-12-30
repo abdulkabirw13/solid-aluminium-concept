@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="SOLID ALUMINIUM CONCEPT — professional aluminium and Gerard roofing, windows, doors, water collection systems, and floor and wall tiling.">
+  <meta name="theme-color" content="#0b2d52">
+  <title>SOLID ALUMINIUM CONCEPT | Solid Protection. Elegant Finish.</title>
+  <style>
+    :root{--navy:#0b2d52;--blue:#1769aa;--gold:#d5a642;--ink:#172536;--muted:#667487;--paper:#f5f7fa;--white:#fff}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);line-height:1.6;background:#fff}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+    header{position:sticky;top:0;z-index:10;background:#fff;border-bottom:1px solid #e6ebf0}
+    .nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .brand{display:flex;align-items:center;gap:11px;font-weight:900;letter-spacing:.3px;color:var(--navy);line-height:1.1}
+    .mark{width:45px;height:45px;border-radius:12px;background:linear-gradient(145deg,#0b2d52,#2791d0);display:grid;place-items:center;color:white;font-size:25px}
+    .brand small{display:block;font-size:10px;letter-spacing:1.5px;color:var(--muted);margin-top:5px}
+    nav{display:flex;align-items:center;gap:22px;font-size:14px;font-weight:700}nav a:hover{color:var(--blue)}
+    .btn{display:inline-block;background:var(--gold);color:#172536;padding:13px 19px;border-radius:7px;font-weight:800;border:0}
+    .btn.dark{background:var(--navy);color:#fff}.btn:hover{filter:brightness(.96)}
+    .hero{background:linear-gradient(115deg,rgba(6,31,58,.96),rgba(11,55,91,.88)),radial-gradient(circle at 80% 20%,#397da7,transparent 40%);color:white;padding:90px 0 84px}
+    .hero-grid{display:grid;grid-template-columns:1.2fr .8fr;align-items:center;gap:45px}
+    .eyebrow{color:#f1c96c;font-size:12px;font-weight:900;letter-spacing:2px;text-transform:uppercase}
+    h1{font-size:clamp(38px,5.5vw,65px);line-height:1.06;margin:15px 0 18px;max-width:720px}
+    .hero p{font-size:18px;color:#dce7f1;max-width:610px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+    .hero-panel{border:1px solid rgba(255,255,255,.25);background:rgba(255,255,255,.08);border-radius:18px;padding:27px;backdrop-filter:blur(4px)}
+    .hero-panel strong{display:block;font-size:22px;margin-bottom:8px}.hero-panel p{font-size:14px;margin:0 0 18px}
+    .trust{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:28px}
+    .trust div{border-top:1px solid rgba(255,255,255,.25);padding-top:13px;font-size:13px;color:#dce7f1}.trust b{display:block;color:#fff;font-size:15px}
+    section{padding:72px 0}.section-head{max-width:650px;margin-bottom:32px}.section-head h2{font-size:clamp(28px,4vw,40px);line-height:1.15;color:var(--navy);margin:8px 0 12px}.section-head p{color:var(--muted);margin:0}
+    .services{background:var(--paper)}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .card{background:#fff;border:1px solid #e4eaf0;border-radius:13px;padding:24px;box-shadow:0 8px 24px rgba(10,35,60,.04)}
+    .ico{width:44px;height:44px;border-radius:10px;background:#eaf3fb;color:var(--blue);display:grid;place-items:center;font-size:23px;margin-bottom:15px}
+    .card h3{color:var(--navy);margin:0 0 8px;font-size:19px}.card p{color:var(--muted);font-size:14px;margin:0}
+    .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:42px;align-items:center}
+    .about-box{background:linear-gradient(145deg,#0b2d52,#1769aa);color:white;padding:35px;border-radius:16px;min-height:280px;display:flex;flex-direction:column;justify-content:flex-end}
+    .about-box .roof{font-size:64px;line-height:1}.about-box h3{font-size:25px;margin:14px 0 6px}.about-box p{color:#dce7f1;margin:0}
+    .ticks{padding:0;list-style:none}.ticks li{margin:12px 0;color:#34465a}.ticks li:before{content:"✓";font-weight:900;color:#16824b;margin-right:10px}
+    .gallery{background:var(--paper)}.gallery-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+    .photo-slot{min-height:190px;border-radius:12px;background:linear-gradient(145deg,#dce6ef,#b9cad9);display:flex;align-items:center;justify-content:center;text-align:center;padding:20px;color:#334b62;border:1px dashed #8da5b9}
+    .photo-slot span{display:block;font-size:30px;margin-bottom:8px}.photo-slot b{display:block}
+    .contact{background:var(--navy);color:#fff}.contact .section-head h2{color:#fff}.contact .section-head p{color:#d2dfeb}
+    .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:start}
+    .contact-card{background:#fff;color:var(--ink);padding:26px;border-radius:14px}.contact-card h3{margin-top:0;color:var(--navy)}
+    .contact-line{padding:12px 0;border-bottom:1px solid #e8edf2}.contact-line:last-child{border:0}
+    .contact-line small{display:block;color:var(--muted);font-weight:700;text-transform:uppercase;letter-spacing:1px;font-size:10px}
+    .contact-line a{font-weight:800;color:var(--navy);overflow-wrap:anywhere}
+    footer{background:#071e36;color:#c4d0dc;padding:24px 0;font-size:13px}.foot{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+    .wa{position:fixed;right:18px;bottom:18px;z-index:20;background:#19a75a;color:white;padding:13px 17px;border-radius:30px;font-weight:900;box-shadow:0 7px 22px #0003}
+    @media(max-width:760px){nav{display:none}.hero{padding:65px 0}.hero-grid,.about-grid,.contact-grid{grid-template-columns:1fr}.cards{grid-template-columns:1fr 1fr}.gallery-grid{grid-template-columns:1fr 1fr}.trust{grid-template-columns:1fr 1fr}}
+    @media(max-width:480px){.cards,.gallery-grid{grid-template-columns:1fr}.hero-panel{padding:20px}section{padding:55px 0}}
+  </style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#home"><span class="mark">⌂</span><span>SOLID ALUMINIUM<small>CONCEPT</small></span></a>
+    <nav aria-label="Main navigation"><a href="#home">Home</a><a href="#services">Services</a><a href="#about">About</a><a href="#gallery">Projects</a><a href="#contact">Contact</a></nav>
+    <a class="btn dark" href="https://wa.me/2347089587033?text=Hello%20Solid%20Aluminium%20Concept%2C%20I%20need%20a%20quotation.">Get a quote</a>
+  </div>
+</header>
+<main>
+  <section class="hero" id="home">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="eyebrow">Quality workmanship • Reliable service</div>
+        <h1>Solid Protection.<br>Elegant Finish.</h1>
+        <p>Professional roofing, aluminium installations and tiling solutions that give your property a clean finish and dependable protection.</p>
+        <div class="hero-actions"><a class="btn" href="#contact">Request a quotation</a><a class="btn" style="background:transparent;color:#fff;border:1px solid #ffffff80" href="#services">Explore our services</a></div>
+        <div class="trust"><div><b>Roofing</b>Aluminium & Gerard</div><div><b>Finishing</b>Windows, doors & tiling</div><div><b>Service</b>Project-focused delivery</div></div>
+      </div>
+      <div class="hero-panel"><div class="eyebrow">SOLID ALUMINIUM CONCEPT</div><strong>Build with confidence.</strong><p>From roof covering to the finishing details, we help bring your building project together with care and attention.</p><a class="btn" href="https://wa.me/2347089587033?text=Hello%20Solid%20Aluminium%20Concept%2C%20please%20tell%20me%20more%20about%20your%20services.">Chat with us on WhatsApp</a></div>
+    </div>
+  </section>
+  <section class="services" id="services">
+    <div class="wrap">
+      <div class="section-head"><div class="eyebrow">What we do</div><h2>Our services</h2><p>Practical building solutions delivered with attention to detail, neat finishing and customer satisfaction.</p></div>
+      <div class="cards">
+        <article class="card"><div class="ico">⌂</div><h3>Aluminium Roofing</h3><p>Supply and installation of aluminium roofing sheets, roofing accessories and finishing components.</p></article>
+        <article class="card"><div class="ico">◆</div><h3>Gerard Roofing</h3><p>Gerard roof installation and related roofing finishing for a distinctive roof appearance.</p></article>
+        <article class="card"><div class="ico">▤</div><h3>Aluminium Windows & Doors</h3><p>Aluminium window and door solutions designed to complement your building.</p></article>
+        <article class="card"><div class="ico">⌁</div><h3>Water Collectors</h3><p>Gutters, downpipes and water collection components fitted to help manage roof runoff.</p></article>
+        <article class="card"><div class="ico">▦</div><h3>Floor & Wall Tiling</h3><p>Floor and wall tiling with careful layout, alignment and clean finishing.</p></article>
+        <article class="card"><div class="ico">✦</div><h3>Finishing & Installation</h3><p>Professional installation support and finishing details for a polished result.</p></article>
+      </div>
+    </div>
+  </section>
+  <section id="about">
+    <div class="wrap about-grid">
+      <div class="about-box"><div class="roof">⌂</div><h3>Solid work. Clean finish.</h3><p>We focus on dependable workmanship and details that make a difference.</p></div>
+      <div><div class="eyebrow">About our company</div><div class="section-head"><h2>Building trust, one project at a time.</h2><p>SOLID ALUMINIUM CONCEPT provides roofing and building-finishing services for residential and commercial projects. We work with customers to understand their requirements and provide clear quotations before work begins.</p></div>
+        <ul class="ticks"><li>Clear communication from enquiry to completion</li><li>Attention to measurements and finishing details</li><li>Services across roofing, aluminium and tiling</li><li>Quotation based on your project requirements</li></ul>
+        <a class="btn dark" href="#contact">Discuss your project</a>
+      </div>
+    </div>
+  </section>
+  <section class="gallery" id="gallery">
+    <div class="wrap"><div class="section-head"><div class="eyebrow">Our work</div><h2>Project gallery</h2><p>Add your real completed-project photos here to show customers the quality of your work. Replace each photo box with your own project image.</p></div>
+      <div class="gallery-grid">
+        <div class="photo-slot"><div><span>⌂</span><b>Aluminium roofing project</b><small>Add your project photo</small></div></div>
+        <div class="photo-slot"><div><span>▤</span><b>Roof finishing details</b><small>Add your project photo</small></div></div>
+        <div class="photo-slot"><div><span>▦</span><b>Building finishing project</b><small>Add your project photo</small></div></div>
+      </div>
+    </div>
+  </section>
+  <section class="contact" id="contact">
+    <div class="wrap"><div class="section-head"><div class="eyebrow">Let's talk about your project</div><h2>Request a quotation</h2><p>Send us your project details or photos on WhatsApp. We will discuss your requirements and quotation.</p></div>
+      <div class="contact-grid">
+        <div><h3>Ready to get started?</h3><p style="color:#d2dfeb">For a faster response, include your location, the service you need and any available measurements or site photos.</p><a class="btn" href="https://wa.me/2347089587033?text=Hello%20Solid%20Aluminium%20Concept.%20I%20would%20like%20to%20request%20a%20quotation.%20My%20project%20is%3A">Request on WhatsApp</a></div>
+        <div class="contact-card"><h3>Contact details</h3>
+          <div class="contact-line"><small>WhatsApp / Phone</small><a href="https://wa.me/2347089587033">0708 958 7033</a></div>
+          <div class="contact-line"><small>Email</small><a href="mailto:adesiyankabir37@gmail.com">adesiyankabir37@gmail.com</a></div>
+          <div class="contact-line"><small>Business</small><b>SOLID ALUMINIUM CONCEPT</b></div>
+          <div class="contact-line"><small>Service area</small><b>Ibadan, Oyo State and surrounding areas</b></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap foot"><span>© <span id="year"></span> SOLID ALUMINIUM CONCEPT. All rights reserved.</span><span>Solid Protection. Elegant Finish.</span></div></footer>
+<a class="wa" href="https://wa.me/2347089587033?text=Hello%20Solid%20Aluminium%20Concept%2C%20I%20need%20your%20services." aria-label="Chat with us on WhatsApp">WhatsApp ↗</a>
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
